@@ -48,7 +48,7 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp ESCAPE  &kp N1        &kp N2        &kp N3        &kp N4        &kp N5          &kp PAGE_UP    &kp HOME          &kp UP_ARROW    &kp END                  &kp N0  &kp BSPC
+&kp ESCAPE  &kp N1        &kp N2        &kp N3        &kp N4        &kp N5          &kp PAGE_UP    &kp HOME          &kp UP_ARROW    &kp END                  &trans  &kp BSPC
 &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &kp PAGE_DOWN  &kp LEFT_ARROW    &kp DOWN_ARROW  &kp RIGHT                &trans  &trans
 &kp LSHFT   &trans        &trans        &trans        &trans        &trans          &trans         &kp LC(LG(LEFT))  &kp LG(TAB)     &kp LC(LG(RIGHT_ARROW))  &trans  &trans
                                         &kp LGUI      &trans        &kp SPACE       &kp RET        &trans            &kp RALT
@@ -69,6 +69,15 @@
 &kp LCTRL   &trans    &trans  &trans    &trans    &trans       &kp MINUS  &kp EQUAL  &kp LBKT   &kp RBKT  &kp BSLH  &kp ENTER
 &kp LSHFT   &trans    &trans  &trans    &trans    &trans       &kp UNDER  &kp PLUS   &kp LBRC   &kp RBRC  &kp PIPE  &kp TILDE
                               &kp LGUI  &trans    &trans       &trans     &trans     &kp RALT
+            >;
+        };
+
+        layer_3 {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_SUBTRACT  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_PLUS      &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp PERIOD       &trans
+                        &trans  &trans  &trans    &trans  &kp KP_NUMBER_0  &trans
             >;
         };
     };
